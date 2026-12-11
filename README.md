@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ayush Patel</h1>
 <h3 align="center">Aspiring IT Professional</h3>
 
-- 🔭 I’m currently Pursuing IMSCIT **In SkipsUniversity**
+- 🔭 I’m currently Pursuing IMSCIT **In SKIPS UNIVERSITY**
 
 - 🌱 I’m currently Learning **IMSCIT Course**
 
